@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jayant's 5-Day Beginner Gym Plan</title>
+  <style>
+    :root{
+      --bg:#0b1220;
+      --card:#111827;
+      --card-2:#1f2937;
+      --text:#f3f4f6;
+      --muted:#cbd5e1;
+      --accent:#22c55e;
+      --accent-2:#38bdf8;
+      --warn:#f59e0b;
+      --border:#334155;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Arial, Helvetica, sans-serif;
+      background:linear-gradient(180deg,#07101d,#0f172a 28%,#111827 100%);
+      color:var(--text);
+      line-height:1.5;
+    }
+    .container{max-width:1200px;margin:0 auto;padding:24px}
+    .hero{
+      background:linear-gradient(135deg, rgba(34,197,94,.18), rgba(56,189,248,.14));
+      border:1px solid var(--border);
+      border-radius:24px;
+      padding:28px;
+      box-shadow:0 16px 40px rgba(0,0,0,.28);
+      margin-bottom:24px;
+    }
+    h1,h2,h3{margin:0 0 10px}
+    h1{font-size:34px}
+    h2{font-size:24px}
+    h3{font-size:18px}
+    p{margin:8px 0}
+    .sub{color:var(--muted)}
+    .stats,.tips,.days{display:grid;gap:16px}
+    .stats{grid-template-columns:repeat(auto-fit,minmax(140px,1fr));margin-top:18px}
+    .stat,.tip,.day,.exercise,.note,.focus{
+      background:rgba(17,24,39,.9);
+      border:1px solid var(--border);
+      border-radius:18px;
+      padding:16px;
+    }
+    .stat strong{display:block;font-size:24px;color:var(--accent-2)}
+    .tag{
+      display:inline-block;
+      padding:6px 10px;
+      border-radius:999px;
+      font-size:12px;
+      margin-right:8px;
+      margin-bottom:8px;
+      background:#0f1b2f;
+      border:1px solid var(--border);
+      color:#dbeafe;
+    }
+    .days{grid-template-columns:1fr; margin-top:18px}
+    .day-title{
+      display:flex;
+      justify-content:space-between;
+      gap:12px;
+      align-items:flex-start;
+      flex-wrap:wrap;
+      margin-bottom:8px;
+    }
+    .exercise-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:12px;
+      margin-top:14px;
+    }
+    .exercise{
+      background:linear-gradient(180deg, rgba(31,41,55,.95), rgba(15,23,42,.95));
+    }
+    .exercise h4{margin:0 0 8px;font-size:17px}
+    .exercise ul{padding-left:18px;margin:10px 0}
+    .exercise li{margin:5px 0;color:#e5e7eb}
+    a.demo{
+      display:inline-block;
+      text-decoration:none;
+      padding:10px 14px;
+      margin-top:8px;
+      background:linear-gradient(90deg, var(--accent), #16a34a);
+      color:#052e16;
+      font-weight:700;
+      border-radius:12px;
+    }
+    .mini{
+      font-size:13px;
+      color:var(--muted);
+      margin-top:6px;
+    }
+    .tips{
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      margin:24px 0;
+    }
+    .tip h3{color:#bbf7d0}
+    .highlight{color:#bbf7d0;font-weight:700}
+    .warn{color:#fde68a}
+    .footer{
+      margin-top:26px;
+      font-size:13px;
+      color:var(--muted);
+      text-align:center;
+      padding-bottom:20px;
+    }
+    .badge{
+      background:rgba(34,197,94,.15);
+      color:#bbf7d0;
+      padding:6px 10px;
+      border:1px solid rgba(34,197,94,.25);
+      border-radius:999px;
+      font-size:12px;
+      display:inline-block;
+    }
+    .checklist li{margin:7px 0}
+    .top-note{
+      border-left:4px solid var(--warn);
+      background:rgba(245,158,11,.08);
+      padding:12px 14px;
+      border-radius:10px;
+      margin-top:14px;
+    }
+    @media (max-width:700px){
+      h1{font-size:28px}
+      .container{padding:14px}
+      .hero{padding:20px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <span class="badge">Beginner • 5 Days/Week • Chest Priority • Fat Loss + Lean Muscle</span>
+      <h1>5-Day Gym Workout Plan</h1>
+      <p class="sub">
+        Built for a 28-year-old beginner (81 kg, 5'10") who wants to reduce belly/face fat,
+        build lean muscle, and bring up a weaker chest. This plan keeps volume manageable,
+        focuses on form first, and hits chest <strong>2 times each week</strong>.
+      </p>
+
+      <div class="top-note">
+        <strong>Important:</strong> You cannot spot-reduce belly or face fat. The way to lean out is
+        by losing overall body fat with a slight calorie deficit, regular strength training, walking/cardio,
+        and consistency. Keep weights moderate and form clean for now.
+      </div>
+
+      <div class="stats">
+        <div class="stat"><div class="sub">Age</div><strong>28</strong></div>
+        <div class="stat"><div class="sub">Weight</div><strong>81 kg</strong></div>
+        <div class="stat"><div class="sub">Height</div><strong>5'10"</strong></div>
+        <div class="stat"><div class="sub">Goal</div><strong>Lean muscle + fat loss</strong></div>
+      </div>
+
+      <div style="margin-top:18px">
+        <span class="tag">Sessions: 60–75 min</span>
+        <span class="tag">Rest: 60–90 sec on most sets</span>
+        <span class="tag">Compound lifts: 90–120 sec</span>
+        <span class="tag">Cardio: 2–4 short sessions/week</span>
+      </div>
+    </section>
+
+    <section class="tips">
+      <div class="tip">
+        <h3>How hard to train</h3>
+        <p>Use a weight that leaves about <span class="highlight">1–3 reps in reserve</span>. Your final reps should feel challenging but still controlled.</p>
+      </div>
+      <div class="tip">
+        <h3>Progression rule</h3>
+        <p>When you hit the <span class="highlight">top of the rep range</span> on all sets with good form, increase the weight by the smallest possible amount next week.</p>
+      </div>
+      <div class="tip">
+        <h3>Chest priority</h3>
+        <p>Chest is trained on <span class="highlight">Day 1</span> and again on <span class="highlight">Day 4</span> with extra incline and fly work to help bring it up.</p>
+      </div>
+      <div class="tip">
+        <h3>Cardio for fat loss</h3>
+        <p>Add <span class="highlight">15–20 min incline walking</span> after 2–3 sessions, plus try to hit <span class="highlight">7k–10k steps/day</span>.</p>
+      </div>
+    </section>
+
+    <section class="days">
+      <div class="day">
+        <div class="day-title">
+          <div>
+            <h2>Day 1 — Chest + Triceps (Main Chest Strength Day)</h2>
+            <p class="sub">Goal: build chest strength and confidence with pressing form.</p>
+          </div>
+          <div class="focus">
+            <strong>Warm-up</strong>
+            <div class="mini">5 min treadmill + band pull-aparts 2×15 + light push-ups 2×8</div>
+          </div>
+        </div>
+
+        <div class="exercise-grid">
+          <div class="exercise">
+            <h4>1) Barbell Bench Press — 4 sets × 6–8 reps</h4>
+            <ul>
+              <li>Shoulder blades tucked back</li>
+              <li>Feet planted firmly</li>
+              <li>Lower to mid chest, not neck</li>
+            </ul>
+            <a class="demo" href="https://www.muscleandstrength.com/exercises/barbell-bench-press.html" target="_blank">Open form clip</a>
+            <div class="mini">Chest priority lift — start here while fresh.</div>
+          </div>
+
+          <div class="exercise">
+            <h4>2) Incline Dumbbell Press — 3 sets × 8–10 reps</h4>
+            <ul>
+              <li>Bench at low-to-moderate incline</li>
+              <li>Control the lowering phase</li>
+              <li>Do not bounce the weights</li>
+            </ul>
+            <a class="demo" href="https://www.muscleandstrength.com/exercises/incline-dumbbell-bench-press.html" target="_blank">Open form clip</a>
+          </div>
+
+          <div class="exercise">
+            <h4>3) Cable Fly — 3 sets × 12–15 reps</h4>
+            <ul>
+              <li>Slight elbow bend</li>
+              <li>Bring hands together in an arc</li>
+              <li>Slow squeeze at center</li>
+            </ul>
+            <a class="demo" href="https://www.muscleandstrength.com/exercises/cable-crossovers-%28mid-chest%29.html" target="_blank">Open form clip</a>
+          </div>
+
+          <div class="exercise">
+            <h4>4) Assisted Dips or Machine Chest Press — 2–3 sets × 10–12 reps</h4>
+            <ul>
+              <li>Choose the one that feels safer on shoulders</li>
+              <li>Controlled reps only</li>
+            </ul>
+          </div>
+
+          <div class="exercise">
+            <h4>5) Rope Triceps Pushdown — 3 sets × 10–12 reps</h4>
+            <ul>
+              <li>Elbows pinned to sides</li>
+              <li>Full extension without swinging</li>
+            </ul>
+          </div>
+
+          <div class="exercise">
+            <h4>6) Incline Walk — 15 min</h4>
+            <ul>
+              <li>Moderate pace</li>
+              <li>Keep breathing steady</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="day">
+        <div class="day-title">
+          <div>
+            <h2>Day 2 — Back + Biceps</h2>
+            <p class="sub">Goal: balance the upper body, improve posture, and support your bench/chest work.</p>
+          </div>
+          <div class="focus">
+            <strong>Warm-up</strong>
+            <div class="mini">5 min rower + scapular retractions + light lat pulldown 2×12</div>
+          </div>
+        </div>
+
+        <div class="exercise-grid">
+          <div class="exercise">
+            <h4>1) Seated Lat Pulldown — 4 sets × 8–10 reps</h4>
+            <ul>
+              <li>Pull elbows down, not just hands</li>
+              <li>Bring bar to upper chest</li>
+              <li>Do not lean back too much</li>
+            </ul>
+            <a class="demo" href="https://www.acefitness.org/resources/everyone/exercise-library/158/seated-lat-pulldown/" target="_blank">Open form guide</a>
+          </div>
+
+          <div class="exercise">
+            <h4>2) Seated Cable Row — 3 sets × 8–10 reps</h4>
+            <ul>
+              <li>Chest up</li>
+              <li>Pull elbows back close to ribs</li>
+              <li>Pause briefly at the finish</li>
+            </ul>
+            <a class="demo" href="https://www.acefitness.org/resources/everyone/exercise-library/48/seated-row/" target="_blank">Open form guide</a>
+          </div>
+
+          <div class="exercise">
+            <h4>3) Chest-Supported Row or Machine Row — 3 sets × 10–12 reps</h4>
+            <ul>
+              <li>Great for learning without lower-back fatigue</li>
+            </ul>
+          </div>
+
+          <div class="exercise">
+            <h4>4) Dumbbell Biceps Curl — 3 sets × 10–12 reps</h4>
+            <ul>
+              <li>No swinging</li>
+              <li>Full stretch at bottom</li>
+            </ul>
+          </div>
+
+          <div class="exercise">
+            <h4>5) Hammer Curl — 2 sets × 12 reps</h4>
+            <ul>
+              <li>Neutral grip</li>
+              <li>Slow lowering phase</li>
+            </ul>
+          </div>
+
+          <div class="exercise">
+            <h4>6) Dead Bug or Reverse Crunch — 3 sets × 10–12 reps</h4>
+            <ul>
+              <li>Brace abs hard</li>
+              <li>Move slowly</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="day">
+        <div class="day-title">
+          <div>
+            <h2>Day 3 — Legs + Core</h2>
+            <p class="sub">Goal: build a base, improve metabolism, and strengthen your whole frame.</p>
+          </div>
+          <div class="focus">
+            <strong>Warm-up</strong>
+            <div class="mini">5 min bike + bodyweight squats 2×10 + hip hinges 2×10</div>
+          </div>
+        </div>
+
+        <div class="exercise-grid">
+          <div class="exercise">
+            <h4>1) Goblet Squat — 4 sets × 8–10 reps</h4>
+            <ul>
+              <li>Chest tall</li>
+              <li>Drive knees out</li>
+              <li>Keep full foot on floor</li>
+            </ul>
+            <a class="demo" href="https://www.acefitness.org/resources/everyone/exercise-library/362/goblet-squat/" target="_blank">Open form guide</a>
+          </div>
+
+          <div class="exercise">
+            <h4>2) Romanian Deadlift — 3 sets × 8–10 reps</h4>
+            <ul>
+              <li>Soft knees</li>
+              <li>Hips move back</li>
+              <li>Keep weight close to legs</li>
+            </ul>
+            <a class="demo" href="https://www.acefitness.org/resources/everyone/exercise-library/317/romanian-deadlift/" target="_blank">Open form guide</a>
+          </div>
+
+          <div class="exercise">
+            <h4>3) Leg Press — 3 sets × 10–12 reps</h4>
+            <ul>
+              <li>Do not lock knees hard</li>
+              <li>Control depth</li>
+            </ul>
+            <a class="demo" href="https://www.muscleandstrength.com/exercises/45-degree-leg-press.html" target="_blank">Open form clip</a>
+          </div>
+
+          <div class="exercise">
+            <h4>4) Walking Lunges — 2 sets × 10 steps each leg</h4>
+            <ul>
+              <li>Shorter steps if balance is difficult</li>
+              <li>Stay upright</li>
+            </ul>
+          </div>
+
+          <div class="exercise">
+            <h4>5) Leg Curl — 3 sets × 12 reps</h4>
+            <ul>
+              <li>Squeeze hamstrings at the top</li>
+            </ul>
+          </div>
+
+          <div class="exercise">
+            <h4>6) Plank — 3 rounds × 30–45 sec</h4>
+            <ul>
+              <li>Ribs down</li>
+              <li>Glutes tight</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="day">
+        <div class="day-title">
+          <div>
+            <h2>Day 4 — Shoulders + Upper Chest + Arms</h2>
+            <p class="sub">Goal: second chest touch, upper-body shape, shoulder stability, and arm work.</p>
+          </div>
+          <div class="focus">
+            <strong>Warm-up</strong>
+            <div class="mini">5 min walk + band external rotations 2×15 + very light DB presses</div>
+          </div>
+        </div>
+
+        <div class="exercise-grid">
+          <div class="exercise">
+            <h4>1) Seated Dumbbell Shoulder Press — 4 sets × 8–10 reps</h4>
+            <ul>
+              <li>Do not arch lower back</li>
+              <li>Press slightly inward overhead</li>
+            </ul>
+            <a class="demo" href="https://www.muscleandstrength.com/exercises/seated-dumbbell-press.html" target="_blank">Open form clip</a>
+          </div>
+
+          <div class="exercise">
+            <h4>2) Incline Chest Press — 3 sets × 8–10 reps</h4>
+            <ul>
+              <li>Extra upper-chest work</li>
+              <li>Use slightly lighter weight than Day 1</li>
+            </ul>
+            <a class="demo" href="https://www.acefitness.org/resources/everyone/exercise-library/25/incline-chest-press/" target="_blank">Open form guide</a>
+          </div>
+
+          <div class="exercise">
+            <h4>3) Lateral Raise — 3 sets × 12–15 reps</h4>
+            <ul>
+              <li>Raise to shoulder height</li>
+              <li>Lead with elbows</li>
+              <li>Use light weights</li>
+            </ul>
+          </div>
+
+          <div class="exercise">
+            <h4>4) Face Pull — 3 sets × 12–15 reps</h4>
+            <ul>
+              <li>Pull rope toward upper face</li>
+              <li>Great for shoulder health and posture</li>
+            </ul>
+          </div>
+
+          <div class="exercise">
+            <h4>5) Rope Pushdown — 2–3 sets × 12 reps</h4>
+            <ul>
+              <li>Controlled lockout</li>
+            </ul>
+          </div>
+
+          <div class="exercise">
+            <h4>6) Incline Dumbbell Curl — 2–3 sets × 10–12 reps</h4>
+            <ul>
+              <li>Slow eccentric</li>
+              <li>Stretch the biceps at bottom</li>
+            </ul>
+            <a class="demo" href="https://www.muscleandstrength.com/exercises/incline-dumbbell-curl.html" target="_blank">Open form clip</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="day">
+        <div class="day-title">
+          <div>
+            <h2>Day 5 — Full Body + Conditioning</h2>
+            <p class="sub">Goal: burn calories, practice movement quality, and finish the week without crushing recovery.</p>
+          </div>
+          <div class="focus">
+            <strong>Warm-up</strong>
+            <div class="mini">5 min light cardio + bodyweight mobility + one light set of each first exercise</div>
+          </div>
+        </div>
+
+        <div class="exercise-grid">
+          <div class="exercise">
+            <h4>1) Dumbbell Bench Press — 3 sets × 10 reps</h4>
+            <ul>
+              <li>Extra chest volume</li>
+              <li>Pause lightly at the bottom</li>
+            </ul>
+            <a class="demo" href="https://www.muscleandstrength.com/exercises/dumbbell-bench-press.html" target="_blank">Open form clip</a>
+          </div>
+
+          <div class="exercise">
+            <h4>2) Lat Pulldown or Assisted Pull-up — 3 sets × 10 reps</h4>
+            <ul>
+              <li>Keep shoulders down and away from ears</li>
+            </ul>
+          </div>
+
+          <div class="exercise">
+            <h4>3) Dumbbell Romanian Deadlift — 3 sets × 10 reps</h4>
+            <ul>
+              <li>Perfect your hip hinge</li>
+              <li>Use lighter load than Day 3 if needed</li>
+            </ul>
+          </div>
+
+          <div class="exercise">
+            <h4>4) Walking Lunges or Step-ups — 2 sets × 12 each leg</h4>
+            <ul>
+              <li>Stay balanced</li>
+              <li>Slow and clean reps</li>
+            </ul>
+          </div>
+
+          <div class="exercise">
+            <h4>5) Farmer Carry — 3 rounds × 30–40 m</h4>
+            <ul>
+              <li>Stand tall</li>
+              <li>Brace core and walk with control</li>
+            </ul>
+          </div>
+
+          <div class="exercise">
+            <h4>6) Incline Walk / Bike — 15–20 min</h4>
+            <ul>
+              <li>Moderate intensity</li>
+              <li>You should still be able to talk in short sentences</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tips">
+      <div class="tip">
+        <h3>Weekly schedule</h3>
+        <ul class="checklist">
+          <li><strong>Mon:</strong> Day 1</li>
+          <li><strong>Tue:</strong> Day 2</li>
+          <li><strong>Wed:</strong> Day 3</li>
+          <li><strong>Thu:</strong> Rest or light walk</li>
+          <li><strong>Fri:</strong> Day 4</li>
+          <li><strong>Sat:</strong> Day 5</li>
+          <li><strong>Sun:</strong> Rest</li>
+        </ul>
+      </div>
+
+      <div class="tip">
+        <h3>Nutrition for getting leaner</h3>
+        <ul class="checklist">
+          <li>Aim for a <strong>small calorie deficit</strong>, not a crash diet.</li>
+          <li>Protein target: <strong>130–170 g/day</strong>.</li>
+          <li>Drink enough water and keep meals mostly simple: protein + carbs + vegetables.</li>
+          <li>Sleep <strong>7–8 hours</strong> to recover and hold muscle while losing fat.</li>
+        </ul>
+      </div>
+
+      <div class="tip">
+        <h3>Beginner rules that matter</h3>
+        <ul class="checklist">
+          <li>Do not train to failure on every set.</li>
+          <li>Start lighter than your ego wants.</li>
+          <li>Master form in weeks 1–4, then push weight slowly.</li>
+          <li>If an exercise hurts your joints, swap it for a machine version.</li>
+        </ul>
+      </div>
+
+      <div class="tip">
+        <h3>Chest growth checklist</h3>
+        <ul class="checklist">
+          <li>Bench twice weekly.</li>
+          <li>Use a full range of motion.</li>
+          <li>Slow the lowering phase.</li>
+          <li>Keep shoulder blades back while pressing.</li>
+          <li>Add 1 rep or a tiny bit of weight whenever you can.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="note">
+      <h2>4-Week progression</h2>
+      <p><strong>Week 1:</strong> Learn the movements and stay conservative.</p>
+      <p><strong>Week 2:</strong> Add 1–2 reps total on a few lifts or a tiny weight increase.</p>
+      <p><strong>Week 3:</strong> Try to hit the top end of each rep range.</p>
+      <p><strong>Week 4:</strong> Keep weights similar but improve technique, control, and consistency.</p>
+      <p class="warn"><strong>If recovery feels poor:</strong> remove 1 accessory exercise per day or reduce cardio slightly.</p>
+    </section>
+
+    <div class="footer">
+      Built as a simple browser-friendly gym plan. External demo pages open in a new tab in case some sites block previews inside HTML.
+    </div>
+  </div>
+</body>
+</html>
